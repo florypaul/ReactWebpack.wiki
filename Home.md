@@ -5,6 +5,7 @@ https://hackteam.io/blog/create-react-project-from-scratch-without-framework/
 
 
 https://webpack.js.org/
+https://babel.dev/docs/ 
 
 
 Node version - 14 or higher
